@@ -54,10 +54,10 @@
   resolved "https://registry.npmmirror.com/@algolia/client-common/-/client-common-5.19.0.tgz#efddaaf28f0f478117c2aab22d19c99b06f99761"
   integrity sha512-2ERRbICHXvtj5kfFpY5r8qu9pJII/NAHsdgUXnUitQFwPdPL7wXiupcvZJC7DSntOnE8AE0lM7oDsPhrJfj5nQ==
 
-"@algolia/client-common@5.67.0":
-  version "5.67.0"
-  resolved "https://registry.npmmirror.com/@algolia/client-common/-/client-common-5.67.0.tgz#578d793527859c17f42bc001976407de23f9fc9b"
-  integrity sha512-DBaGnpsk9LvqAioiv5lPEgc2l88fNuNpPP++LH/igfWevpBGJoebptvzrUXo5Ng/GQ1rUP/OWgw/FcQ33fbpcA==
+"@algolia/client-common@5.68.0":
+  version "5.68.0"
+  resolved "https://registry.npmmirror.com/@algolia/client-common/-/client-common-5.68.0.tgz#8a1f30ee18bacc29812516d56bd2aff2af85181c"
+  integrity sha512-VtowrtGGnEG4xRQ/qPvNBmBJBNHq4GIHW4nwWBEylcCiiX5bBfy+Mp38DMYcEeCpW146FUPibGhla1UXRTAZkQ==
 
 "@algolia/client-insights@5.19.0":
   version "5.19.0"
@@ -99,15 +99,15 @@
     "@algolia/requester-fetch" "5.19.0"
     "@algolia/requester-node-http" "5.19.0"
 
-"@algolia/client-search@^5.67.0":
-  version "5.67.0"
-  resolved "https://registry.npmmirror.com/@algolia/client-search/-/client-search-5.67.0.tgz#926046e71c9801b9ff9adba6634da2c42aa2f73b"
-  integrity sha512-u0+T5I/CtGcjvQtxbbHCdGzANXSenaQ7WH4f7crGxEAE0bn+YQxvg9XTSHG6G/WBNoLPif3LgN6NINn5iqvelQ==
+"@algolia/client-search@^5.68.0":
+  version "5.68.0"
+  resolved "https://registry.npmmirror.com/@algolia/client-search/-/client-search-5.68.0.tgz#90b91bcac55912fc033e7bfb355e728baa7b13d4"
+  integrity sha512-uJ2kfSIGW2PpWiWpC4qd5n8FUVtWvJRt/GlJD9z3Wz4WLDVA7Xr1wopQgBLDaMRBZZ8jTkrUKj2qbIKEjbsvVA==
   dependencies:
-    "@algolia/client-common" "5.67.0"
-    "@algolia/requester-browser-xhr" "5.67.0"
-    "@algolia/requester-fetch" "5.67.0"
-    "@algolia/requester-node-http" "5.67.0"
+    "@algolia/client-common" "5.68.0"
+    "@algolia/requester-browser-xhr" "5.68.0"
+    "@algolia/requester-fetch" "5.68.0"
+    "@algolia/requester-node-http" "5.68.0"
 
 "@algolia/ingestion@1.19.0":
   version "1.19.0"
@@ -146,12 +146,12 @@
   dependencies:
     "@algolia/client-common" "5.19.0"
 
-"@algolia/requester-browser-xhr@5.67.0":
-  version "5.67.0"
-  resolved "https://registry.npmmirror.com/@algolia/requester-browser-xhr/-/requester-browser-xhr-5.67.0.tgz#f1f5b1d5bd61af3687f7deaaa06087386f5b01dc"
-  integrity sha512-i5RGzvCwegGoh+MGtA1fBvzjtVhyP/illfwMjVOmEHheoxi6OLA7T6B7TjzJwXdomUBExqtycvY2Rmy0nlEehg==
+"@algolia/requester-browser-xhr@5.68.0":
+  version "5.68.0"
+  resolved "https://registry.npmmirror.com/@algolia/requester-browser-xhr/-/requester-browser-xhr-5.68.0.tgz#4145823a4e972c354b54c79e11520d0426a8673c"
+  integrity sha512-X3OgUn/nE/lI6he139mDN3qhTb/o/NB3y5Iw551h2v89AI9NKuFwMq6PB9SlUtpHxCRY/uHW9cVh02BUxetCig==
   dependencies:
-    "@algolia/client-common" "5.67.0"
+    "@algolia/client-common" "5.68.0"
 
 "@algolia/requester-fetch@5.19.0":
   version "5.19.0"
@@ -160,12 +160,12 @@
   dependencies:
     "@algolia/client-common" "5.19.0"
 
-"@algolia/requester-fetch@5.67.0":
-  version "5.67.0"
-  resolved "https://registry.npmmirror.com/@algolia/requester-fetch/-/requester-fetch-5.67.0.tgz#a9458aedaa8ae59dbe077bd60af6d95213f9734e"
-  integrity sha512-4BO+J4g9T6PBp8n0xR+8j91UnDEvPBc+yPeVlfFncXIptX5KAver+OZJxHKy2YXwqtGgNiWy6V2EJNkatv5kVw==
+"@algolia/requester-fetch@5.68.0":
+  version "5.68.0"
+  resolved "https://registry.npmmirror.com/@algolia/requester-fetch/-/requester-fetch-5.68.0.tgz#dcd9036bd4fbf87fa2920bcd1da16da039783c0d"
+  integrity sha512-5unSrtKT4Nm4eYAOhb0LHIjbIxscQcu/bLwuZXHj1zi3tP3PqGDnCeJK1Es6Xpl5awf/j5EZEU5LxP7aXenIVA==
   dependencies:
-    "@algolia/client-common" "5.67.0"
+    "@algolia/client-common" "5.68.0"
 
 "@algolia/requester-node-http@5.19.0":
   version "5.19.0"
@@ -174,12 +174,12 @@
   dependencies:
     "@algolia/client-common" "5.19.0"
 
-"@algolia/requester-node-http@5.67.0":
-  version "5.67.0"
-  resolved "https://registry.npmmirror.com/@algolia/requester-node-http/-/requester-node-http-5.67.0.tgz#0ab485f43e71b853219f5cc5c20acb595d23c7b2"
-  integrity sha512-L2/WJasQ+7ypioVOW8Y33cff+gtxiJaZEgzW8M4602qAUFwzIiuolzVv157mU1JToKMVLRzP9La3Kbb11xOqUg==
+"@algolia/requester-node-http@5.68.0":
+  version "5.68.0"
+  resolved "https://registry.npmmirror.com/@algolia/requester-node-http/-/requester-node-http-5.68.0.tgz#83b09189f35548bb16ba52eeba553bfa2586d5f3"
+  integrity sha512-snOYQEV3H6J0CRcrIFXwMeDs+KhlCV8zBAW4bcupCE+JpxqaOE6OhGPQP4Q+xUH3sv7Gv5ZfMnJR0bfmmAtgrA==
   dependencies:
-    "@algolia/client-common" "5.67.0"
+    "@algolia/client-common" "5.68.0"
 
 "@babel/helper-string-parser@^7.29.11":
   version "7.29.13"
